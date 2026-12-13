@@ -1,0 +1,761 @@
+{
+  "id": "n70",
+  "name": "iNett N70",
+  "sku": "iNett N70 · 70 键",
+  "keyCount": 70,
+  "columns": 18.25,
+  "rows": 5,
+  "seatHeightMm": 21,
+  "plateTopMm": 19,
+  "rimTopMm": 27,
+  "caseOffsetXMm": 23.75,
+  "caseOffsetZMm": 32.6,
+  "tiltDeg": 7.4,
+  "models": [
+    {
+      "checksum": "753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985",
+      "sizeMb": 7.51,
+      "file": "model/753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985.glb",
+      "parts": [
+        {
+          "id": "inett-n70/case",
+          "nodes": [
+            "上盖(阳极金属喷涂-可变)",
+            "下盖(阳极金属喷涂-可变)",
+            "两侧装饰(阳极金属喷涂-可变)",
+            "底部装饰(阳极金属黑色-不可变)",
+            "底部栅格(阳极金属-可变)",
+            "底部大块不锈钢(阳极金属-可变)",
+            "不锈钢(磨砂不锈钢金属黑色-不可变)",
+            "底部pc(阳极金属-不可变)",
+            "底部螺丝(黑色或银色，可变)",
+            "脚贴(黑色硅胶材质-不可变)",
+            "铭牌装饰-栅格(阳极金属黑色或银色-可变)",
+            "铭牌PVD金属",
+            "指示灯",
+            "指示灯栅格(阳极金属黑色-不可变)",
+            "屏幕",
+            "usb口(外圈金属，线芯金属，主体塑料白色固定材质)"
+          ],
+          "materials": []
+        }
+      ],
+      "calibration": {
+        "scale_mm": 100
+      }
+    }
+  ],
+  "keys": [
+    {
+      "id": "n70-0",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "ESC",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-1",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "1",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-2",
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "2",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-3",
+      "x": 3,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "3",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-4",
+      "x": 4,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "4",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-5",
+      "x": 5,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "5",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-6",
+      "x": 6,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "6",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-7",
+      "x": 7,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "7",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-8",
+      "x": 8,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "8",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-9",
+      "x": 9,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "9",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-10",
+      "x": 10,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "0",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-11",
+      "x": 11,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "MINUS",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-12",
+      "x": 12,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "EQUAL",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-13",
+      "x": 13,
+      "y": 0,
+      "w": 2,
+      "h": 1,
+      "text": "BACKSPACE",
+      "profileRow": 1,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-14",
+      "x": 15.25,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "INS",
+      "profileRow": 1,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-15",
+      "x": 16.25,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "HOME",
+      "profileRow": 1,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-16",
+      "x": 17.25,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "text": "PGUP",
+      "profileRow": 1,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-17",
+      "x": 0,
+      "y": 1,
+      "w": 1.5,
+      "h": 1,
+      "text": "TAB",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-18",
+      "x": 1.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "Q",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-19",
+      "x": 2.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "W",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-20",
+      "x": 3.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "E",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-21",
+      "x": 4.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "R",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-22",
+      "x": 5.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "T",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-23",
+      "x": 6.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "Y",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-24",
+      "x": 7.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "U",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-25",
+      "x": 8.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "I",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-26",
+      "x": 9.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "O",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-27",
+      "x": 10.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "P",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-28",
+      "x": 11.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "LBRACKET",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-29",
+      "x": 12.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "RBRACKET",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-30",
+      "x": 13.5,
+      "y": 1,
+      "w": 1.5,
+      "h": 1,
+      "text": "BACKSLASH",
+      "profileRow": 2,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-31",
+      "x": 15.25,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "DEL",
+      "profileRow": 2,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-32",
+      "x": 16.25,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "END",
+      "profileRow": 2,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-33",
+      "x": 17.25,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "text": "PGDN",
+      "profileRow": 2,
+      "outline": "rect",
+      "dzMm": 5.3
+    },
+    {
+      "id": "n70-34",
+      "x": 0,
+      "y": 2,
+      "w": 1.75,
+      "h": 1,
+      "text": "CAPSLOCK",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-35",
+      "x": 1.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "A",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-36",
+      "x": 2.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "S",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-37",
+      "x": 3.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "D",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-38",
+      "x": 4.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "F",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-39",
+      "x": 5.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "G",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-40",
+      "x": 6.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "H",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-41",
+      "x": 7.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "J",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-42",
+      "x": 8.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "K",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-43",
+      "x": 9.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "L",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-44",
+      "x": 10.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "SEMICOLON",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-45",
+      "x": 11.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "text": "QUOTE",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-46",
+      "x": 12.75,
+      "y": 2,
+      "w": 2.25,
+      "h": 1,
+      "text": "ENTER",
+      "profileRow": 3,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-47",
+      "x": 0,
+      "y": 3,
+      "w": 2.25,
+      "h": 1,
+      "text": "LSHIFT",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-48",
+      "x": 2.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "Z",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-49",
+      "x": 3.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "X",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-50",
+      "x": 4.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "C",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-51",
+      "x": 5.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "V",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-52",
+      "x": 6.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "B",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-53",
+      "x": 7.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "N",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-54",
+      "x": 8.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "M",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-55",
+      "x": 9.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "COMMA",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-56",
+      "x": 10.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "PERIOD",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-57",
+      "x": 11.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "SLASH",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-58",
+      "x": 12.25,
+      "y": 3,
+      "w": 2.75,
+      "h": 1,
+      "text": "RSHIFT",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-59",
+      "x": 16.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "text": "UP",
+      "profileRow": 4,
+      "outline": "rect",
+      "dzMm": 4.75
+    },
+    {
+      "id": "n70-60",
+      "x": 0,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "LCTRL",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-61",
+      "x": 1.25,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "LWIN",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-62",
+      "x": 2.5,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "LALT",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-63",
+      "x": 4,
+      "y": 4,
+      "w": 7,
+      "h": 1,
+      "text": "SPACE",
+      "profileRow": 4,
+      "outline": "rect",
+      "dzMm": 4.4
+    },
+    {
+      "id": "n70-64",
+      "x": 11.25,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "RALT",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-65",
+      "x": 12.5,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "FN",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-66",
+      "x": 13.75,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "text": "RCTRL",
+      "profileRow": 4,
+      "outline": "rect"
+    },
+    {
+      "id": "n70-67",
+      "x": 15.25,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "text": "LEFT",
+      "profileRow": 4,
+      "outline": "rect",
+      "dzMm": 4.75
+    },
+    {
+      "id": "n70-68",
+      "x": 16.25,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "text": "DOWN",
+      "profileRow": 4,
+      "outline": "rect",
+      "dzMm": 4.75
+    },
+    {
+      "id": "n70-69",
+      "x": 17.25,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "text": "RIGHT",
+      "profileRow": 4,
+      "outline": "rect",
+      "dzMm": 4.75
+    }
+  ]
+}
