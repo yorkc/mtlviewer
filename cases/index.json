@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-12T11:37:58.285Z",
+  "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
+  "mmPerU": 19.05,
+  "packs": [
+    {
+      "id": "n70",
+      "name": "iNett N70",
+      "sku": "iNett N70 · 70% 71 键",
+      "keyCount": 70,
+      "columns": 18.25,
+      "rows": 5,
+      "seatHeightMm": 21,
+      "plateTopMm": 19,
+      "rimTopMm": 27,
+      "caseOffsetXMm": 23.75,
+      "caseOffsetZMm": 32.6,
+      "tiltDeg": 7.4,
+      "models": [
+        {
+          "checksum": "753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985",
+          "sizeMb": 7.51,
+          "file": "model/753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985.glb",
+          "parts": [
+            {
+              "id": "inett-n70/case",
+              "nodes": [
+                "上盖(阳极金属喷涂-可变)",
+                "下盖(阳极金属喷涂-可变)",
+                "两侧装饰(阳极金属喷涂-可变)",
+                "底部装饰(阳极金属黑色-不可变)",
+                "底部栅格(阳极金属-可变)",
+                "底部大块不锈钢(阳极金属-可变)",
+                "不锈钢(磨砂不锈钢金属黑色-不可变)",
+                "底部pc(阳极金属-不可变)",
+                "底部螺丝(黑色或银色，可变)",
+                "脚贴(黑色硅胶材质-不可变)",
+                "铭牌装饰-栅格(阳极金属黑色或银色-可变)",
+                "铭牌PVD金属",
+                "指示灯",
+                "指示灯栅格(阳极金属黑色-不可变)",
+                "屏幕",
+                "usb口(外圈金属，线芯金属，主体塑料白色固定材质)"
+              ],
+              "materials": []
+            }
+          ],
+          "calibration": {
+            "scale_mm": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "t600",
+      "name": "iNett T600",
+      "sku": "iNett T600 · 59 键 · 6.25U 空格",
+      "keyCount": 59,
+      "columns": 15,
+      "rows": 5,
+      "seatHeightMm": 20.8,
+      "plateTopMm": null,
+      "rimTopMm": null,
+      "caseOffsetXMm": -74.84,
+      "caseOffsetZMm": 272.98,
+      "tiltDeg": 9,
+      "models": [
+        {
+          "checksum": "5219a5ef6a7c4424b1220cccb28ab7e89c0fdc9b99e85d08ea498c8753ddf188",
+          "sizeMb": 3.41,
+          "file": "model/5219a5ef6a7c4424b1220cccb28ab7e89c0fdc9b99e85d08ea498c8753ddf188.glb",
+          "parts": [
+            {
+              "id": "inett-t600/case",
+              "nodes": [
+                "usb(外圈金属，线芯金属，主体塑料黑色固定材质)",
+                "625下巴(阳极金属黑色或银色-可变)",
+                "不锈钢件(阳极金属黑色或银色-可变)",
+                "中配重块(阳极金属黑色或银色-可变)",
+                "内部挡板(阳极金属黑色-不可变)",
+                "大配重块(阳极金属黑色或银色-可变)",
+                "上盖(阳极金属喷涂-可变)",
+                "底壳(阳极金属喷涂-可变)",
+                "背后灯",
+                "灯",
+                "脚贴(黑色硅胶材质-不可变)"
+              ],
+              "materials": []
+            }
+          ],
+          "calibration": {
+            "scale_mm": 100
+          }
+        }
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 4.5
+    }
+  ]
+}
