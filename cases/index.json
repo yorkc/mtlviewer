@@ -20,7 +20,7 @@
         {
           "checksum": "753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985",
           "sizeMb": 7.51,
-          "file": "model/753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985.glb",
+          "file": "model/753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985.mtl3d",
           "parts": [
             {
               "id": "inett-n70/case",
@@ -70,7 +70,7 @@
         {
           "checksum": "5219a5ef6a7c4424b1220cccb28ab7e89c0fdc9b99e85d08ea498c8753ddf188",
           "sizeMb": 3.41,
-          "file": "model/5219a5ef6a7c4424b1220cccb28ab7e89c0fdc9b99e85d08ea498c8753ddf188.glb",
+          "file": "model/5219a5ef6a7c4424b1220cccb28ab7e89c0fdc9b99e85d08ea498c8753ddf188.mtl3d",
           "parts": [
             {
               "id": "inett-t600/case",
