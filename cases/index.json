@@ -15,7 +15,7 @@
       "rimTopMm": 27,
       "caseOffsetXMm": 23.75,
       "caseOffsetZMm": 32.6,
-      "tiltDeg": 7.4,
+      "tiltDeg": 7.5,
       "models": [
         {
           "checksum": "753b06e42ed17982a302fea9a439132e4cacaa8232d1f3ab6db72d317eb9a985",
@@ -49,7 +49,9 @@
             "scale_mm": 100
           }
         }
-      ]
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 3
     },
     {
       "id": "t600",
