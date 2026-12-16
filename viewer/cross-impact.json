@@ -94588,7 +94588,7 @@
         "rows": 2
       }
     ],
-    "activeKitId": "master-layout",
+    "activeKitId": "t600-t600-mxo7c4eb-mqkj",
     "colors": {
       "master-layout": {
         "kitDefault": {
@@ -154977,8 +154977,8 @@
         "stitchingColor": "#787b87",
         "placement": {
           "offset": [
-            -38,
-            -118
+            0,
+            -30
           ]
         }
       },
@@ -154988,7 +154988,7 @@
         "placement": {
           "offset": [
             83,
-            6
+            -5
           ],
           "rotation": 0
         }
