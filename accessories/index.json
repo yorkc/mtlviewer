@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "surfaces": {
+    "esports-random": {
+      "id": "esports-random",
+      "name": "电竞乱纹",
+      "roughness": 0.82,
+      "normalScale": 0.48,
+      "sheen": 0.12,
+      "sheenRoughness": 0.72,
+      "tileMm": 24,
+      "normalMap": "weave/esports-random-normal.webp",
+      "roughnessMap": "weave/esports-random-roughness.webp"
+    },
+    "jiaji": {
+      "id": "jiaji",
+      "name": "佳织布",
+      "roughness": 0.9,
+      "normalScale": 0.28,
+      "sheen": 0.18,
+      "sheenRoughness": 0.85,
+      "tileMm": 16,
+      "normalMap": "weave/jiaji-normal.webp",
+      "roughnessMap": "weave/jiaji-roughness.webp"
+    }
+  },
+  "assets": [
+    {
+      "id": "krk-deskmat-900x400",
+      "type": "mousepad",
+      "name": "KRK 桌垫",
+      "model": "model/krk-deskmat-900x400.mtl3d",
+      "sizeMm": [
+        900,
+        400,
+        4.5
+      ],
+      "surfaces": [
+        "jiaji",
+        "esports-random"
+      ]
+    },
+    {
+      "id": "krk-cable-coiled",
+      "type": "cable",
+      "name": "弹簧数据线",
+      "model": "model/krk-cable-coiled.mtl3d",
+      "variants": [
+        {
+          "id": "purple",
+          "name": "紫色",
+          "sleeveColor": "#6e5aa8",
+          "heatshrinkColor": "#2b2b2f",
+          "metalColor": "#c9cdd4"
+        },
+        {
+          "id": "black",
+          "name": "黑色",
+          "sleeveColor": "#232428",
+          "heatshrinkColor": "#18191c",
+          "metalColor": "#2e3036"
+        },
+        {
+          "id": "ivory",
+          "name": "象牙白",
+          "sleeveColor": "#e7e2d7",
+          "heatshrinkColor": "#d2cbc0",
+          "metalColor": "#d6d9df"
+        }
+      ]
+    },
+    {
+      "id": "krk-cable-straight-coiled",
+      "type": "cable",
+      "name": "直线＋弹簧数据线",
+      "model": "model/krk-cable-straight-coiled.mtl3d",
+      "variants": [
+        {
+          "id": "purple",
+          "name": "紫色",
+          "sleeveColor": "#6e5aa8",
+          "heatshrinkColor": "#2b2b2f",
+          "metalColor": "#c9cdd4"
+        },
+        {
+          "id": "black",
+          "name": "黑色",
+          "sleeveColor": "#232428",
+          "heatshrinkColor": "#18191c",
+          "metalColor": "#2e3036"
+        },
+        {
+          "id": "ivory",
+          "name": "象牙白",
+          "sleeveColor": "#e7e2d7",
+          "heatshrinkColor": "#d2cbc0",
+          "metalColor": "#d6d9df"
+        }
+      ]
+    }
+  ]
+}
