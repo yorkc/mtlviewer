@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:37:58.285Z",
+  "generatedAt": "2026-12-17T09:16:03.945Z",
   "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
   "mmPerU": 19.05,
   "packs": [
@@ -105,11 +105,11 @@
       "keyCount": 6,
       "columns": 3,
       "rows": 2,
-      "seatHeightMm": 8.8,
-      "plateTopMm": 6.8,
+      "seatHeightMm": 16.8,
+      "plateTopMm": null,
       "rimTopMm": 18.8,
-      "caseOffsetXMm": 0,
-      "caseOffsetZMm": -1.02,
+      "caseOffsetXMm": -0.25,
+      "caseOffsetZMm": 2.73,
       "tiltDeg": 0,
       "models": [
         {
@@ -144,7 +144,51 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 8
+      "seatTweakMm": 0
+    },
+    {
+      "id": "custom-e39a28dd5acd",
+      "name": "gb40",
+      "sku": "gb40 · 47 键",
+      "keyCount": 47,
+      "columns": 12.5,
+      "rows": 5,
+      "seatHeightMm": 17.84,
+      "plateTopMm": null,
+      "rimTopMm": 19.83,
+      "caseOffsetXMm": 0.13,
+      "caseOffsetZMm": 5.51,
+      "tiltDeg": 7,
+      "rollDeg": 0,
+      "seatTweakMm": 0,
+      "models": [
+        {
+          "checksum": "e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2",
+          "sizeMb": 2.9,
+          "file": "model/e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2.mtl3d",
+          "parts": [
+            {
+              "id": "custom/case",
+              "nodes": [
+                "圆灯",
+                "灯底",
+                "灯",
+                "两侧按键",
+                "两侧装饰",
+                "右下角铭牌",
+                "挡板",
+                "上盖",
+                "下盖",
+                "圆柱体"
+              ],
+              "materials": []
+            }
+          ],
+          "calibration": {
+            "scale_mm": 100
+          }
+        }
+      ]
     }
   ]
 }
