@@ -1,17 +1,6 @@
 {
   "version": 1,
   "surfaces": {
-    "esports-random": {
-      "id": "esports-random",
-      "name": "电竞乱纹",
-      "roughness": 0.82,
-      "normalScale": 0.48,
-      "sheen": 0.12,
-      "sheenRoughness": 0.72,
-      "tileMm": 24,
-      "normalMap": "weave/esports-random-normal.webp",
-      "roughnessMap": "weave/esports-random-roughness.webp"
-    },
     "jiaji": {
       "id": "jiaji",
       "name": "佳织布",
@@ -22,6 +11,17 @@
       "tileMm": 16,
       "normalMap": "weave/jiaji-normal.webp",
       "roughnessMap": "weave/jiaji-roughness.webp"
+    },
+    "esports-random": {
+      "id": "esports-random",
+      "name": "电竞乱纹",
+      "roughness": 0.82,
+      "normalScale": 0.48,
+      "sheen": 0.12,
+      "sheenRoughness": 0.72,
+      "tileMm": 24,
+      "normalMap": "weave/esports-random-normal.webp",
+      "roughnessMap": "weave/esports-random-roughness.webp"
     }
   },
   "assets": [

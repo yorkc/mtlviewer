@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T09:16:03.945Z",
+  "generatedAt": "2026-12-18T03:26:52.049Z",
   "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
   "mmPerU": 19.05,
   "packs": [
     {
       "id": "n70",
-      "name": "iNett N70",
+      "name": "NesonDesign NoryTek",
       "sku": "iNett N70 · 70% 71 键",
       "keyCount": 70,
       "columns": 18.25,
@@ -145,6 +145,63 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 0
+    },
+    {
+      "id": "product_ac1da19729eb",
+      "name": "HX Pad",
+      "sku": "米色喷涂 · 绿色底壳 · 15键",
+      "keyCount": 15,
+      "columns": 4,
+      "rows": 5.25,
+      "seatHeightMm": 18.34,
+      "plateTopMm": 16.35,
+      "rimTopMm": 24.29,
+      "caseOffsetXMm": 0.15,
+      "caseOffsetZMm": 7.18,
+      "tiltDeg": 7,
+      "models": [
+        {
+          "checksum": "d0b88070ba7fcd6ee384b2869d1d77f995806e8792d6488dcf182eb562078800",
+          "sizeMb": 1.73,
+          "file": "model/d0b88070ba7fcd6ee384b2869d1d77f995806e8792d6488dcf182eb562078800.mtl3d",
+          "parts": [
+            {
+              "id": "hx-pad-beige-coated/upper-shell",
+              "nodes": [
+                "C01_UpperHousing"
+              ],
+              "materials": [
+                "Upper_Beige"
+              ]
+            },
+            {
+              "id": "hx-pad-beige-coated/lower-shell",
+              "nodes": [
+                "C02_LowerHousing",
+                "C07_BottomInsert"
+              ],
+              "materials": [
+                "Lower_Green"
+              ]
+            }
+          ],
+          "calibration": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale_mm": 1000
+          }
+        }
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 6
     },
     {
       "id": "custom-e39a28dd5acd",
