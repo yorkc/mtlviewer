@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:26:52.049Z",
+  "generatedAt": "2026-12-18T04:43:20.795Z",
   "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
   "mmPerU": 19.05,
   "packs": [
@@ -55,7 +55,7 @@
     },
     {
       "id": "t600",
-      "name": "iNett T600",
+      "name": "NesonDesign T600",
       "sku": "iNett T600 · 59 键 · 6.25U 空格",
       "keyCount": 59,
       "columns": 15,
