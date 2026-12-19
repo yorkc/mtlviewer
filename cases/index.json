@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-18T04:43:20.795Z",
+  "generatedAt": "2026-12-19T14:05:34.508Z",
   "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
   "mmPerU": 19.05,
   "packs": [
+    {
+      "id": "custom-e39a28dd5acd",
+      "name": "KBA50",
+      "sku": "gb40 · 47 键",
+      "keyCount": 47,
+      "columns": 12.5,
+      "rows": 5,
+      "seatHeightMm": 17.84,
+      "plateTopMm": null,
+      "rimTopMm": 19.83,
+      "caseOffsetXMm": 0.13,
+      "caseOffsetZMm": 5.51,
+      "tiltDeg": 7,
+      "rollDeg": 0,
+      "seatTweakMm": 0,
+      "models": [
+        {
+          "checksum": "e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2",
+          "sizeMb": 2.9,
+          "file": "model/e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2.mtl3d",
+          "parts": [
+            {
+              "id": "custom/case",
+              "nodes": [
+                "圆灯",
+                "灯底",
+                "灯",
+                "两侧按键",
+                "两侧装饰",
+                "右下角铭牌",
+                "挡板",
+                "上盖",
+                "下盖",
+                "圆柱体"
+              ],
+              "materials": []
+            }
+          ],
+          "calibration": {
+            "scale_mm": 100
+          }
+        }
+      ]
+    },
     {
       "id": "n70",
       "name": "NesonDesign NoryTek",
@@ -204,48 +248,220 @@
       "seatTweakMm": 6
     },
     {
-      "id": "custom-e39a28dd5acd",
-      "name": "gb40",
-      "sku": "gb40 · 47 键",
-      "keyCount": 47,
-      "columns": 12.5,
+      "id": "product_582148473c7a",
+      "name": "Dalco 959 Mini WK",
+      "sku": "原模型配色 · PBR",
+      "keyCount": 61,
+      "columns": 15,
       "rows": 5,
-      "seatHeightMm": 17.84,
-      "plateTopMm": null,
-      "rimTopMm": 19.83,
-      "caseOffsetXMm": 0.13,
-      "caseOffsetZMm": 5.51,
+      "seatHeightMm": 19.82,
+      "plateTopMm": 17.83,
+      "rimTopMm": 25.57,
+      "caseOffsetXMm": 1.06,
+      "caseOffsetZMm": 1.01,
       "tiltDeg": 7,
-      "rollDeg": 0,
-      "seatTweakMm": 0,
       "models": [
         {
-          "checksum": "e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2",
-          "sizeMb": 2.9,
-          "file": "model/e39a28dd5acde2632ebde4a19f3a7771c8161f665956d0878d55901b554467e2.mtl3d",
+          "checksum": "23f10ed6c8e913382ef9ea7110c58db290a26758ff6c5d12946f17417d3db1ae",
+          "sizeMb": 1.03,
+          "file": "model/23f10ed6c8e913382ef9ea7110c58db290a26758ff6c5d12946f17417d3db1ae.mtl3d",
           "parts": [
             {
-              "id": "custom/case",
+              "id": "krk-source/source-finish",
               "nodes": [
-                "圆灯",
-                "灯底",
-                "灯",
-                "两侧按键",
-                "两侧装饰",
-                "右下角铭牌",
-                "挡板",
-                "上盖",
-                "下盖",
-                "圆柱体"
+                "dalco-959-mini-wk__959_Plate.001",
+                "dalco-959-mini-wk__959_Rubber_Foot.001",
+                "dalco-959-mini-wk__959_RubberFoot2.001",
+                "dalco-959-mini-wk__USBC_Connx.011",
+                "dalco-959-mini-wk__959_Plate.002"
               ],
-              "materials": []
+              "materials": [
+                "krk-material-GoldPins",
+                "krk-material-PCB_Black",
+                "krk-material-Steel_Satin",
+                "krk-material-Rubber_Black",
+                "krk-material-Alu_Ano_Hand_Red",
+                "krk-material-Plastiic_Black_Matte"
+              ]
+            },
+            {
+              "id": "krk-source/source-finish-case",
+              "nodes": [
+                "dalco-959-mini-wk__959_Case_Top.001",
+                "dalco-959-mini-wk__959_Case_Bottom.001"
+              ],
+              "materials": [
+                "krk-material-Alu_Ano_Hand_Silver"
+              ]
+            },
+            {
+              "id": "krk-source/source-finish-weight",
+              "nodes": [
+                "dalco-959-mini-wk__959_Weight.001"
+              ],
+              "materials": [
+                "krk-material-Alu_Ano_Hand_Silver"
+              ]
+            },
+            {
+              "id": "krk-source/source-finish-badge",
+              "nodes": [
+                "dalco-959-mini-wk__959_Logo_Plate.001"
+              ],
+              "materials": [
+                "krk-material-Alu_Ano_Hand_Silver"
+              ]
             }
           ],
           "calibration": {
-            "scale_mm": 100
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale_mm": 1000
           }
         }
-      ]
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 5
+    },
+    {
+      "id": "product_6f69682a10b3",
+      "name": "Piggy",
+      "sku": "原模型配色 · PBR",
+      "keyCount": 61,
+      "columns": 15,
+      "rows": 5,
+      "seatHeightMm": 22.01,
+      "plateTopMm": 20.01,
+      "rimTopMm": 27.96,
+      "caseOffsetXMm": 0.97,
+      "caseOffsetZMm": -3.77,
+      "tiltDeg": 5,
+      "models": [
+        {
+          "checksum": "841fb9095ce88fa54eb9e01cc74d73a5ecb1f4a500332e08d53ad26f8951827e",
+          "sizeMb": 1.55,
+          "file": "model/841fb9095ce88fa54eb9e01cc74d73a5ecb1f4a500332e08d53ad26f8951827e.mtl3d",
+          "parts": [
+            {
+              "id": "krk-source/source-finish-case",
+              "nodes": [
+                "piggy__Piggy_Top",
+                "piggy__Piggy_Bottom"
+              ],
+              "materials": [
+                "krk-material-Alu_Ano_Jacky_eBeige"
+              ]
+            },
+            {
+              "id": "krk-source/source-finish-weight",
+              "nodes": [
+                "piggy__Piggy_Weight"
+              ],
+              "materials": [
+                "krk-material-Brass_Satin"
+              ]
+            },
+            {
+              "id": "krk-source/source-finish",
+              "nodes": [
+                "piggy__Piggy_Feet",
+                "piggy__Piggy_Plate",
+                "piggy__USBCConnx.008",
+                "piggy__Piggy_PCB"
+              ],
+              "materials": [
+                "krk-material-GoldPins",
+                "krk-material-PCB_Black",
+                "krk-material-Brass_Satin",
+                "krk-material-Steel_Satin",
+                "krk-material-Rubber_Black",
+                "krk-material-Plastiic_Black_Matte"
+              ]
+            }
+          ],
+          "calibration": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale_mm": 1000
+          }
+        }
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 6
+    },
+    {
+      "id": "product_4811a4c95b6d",
+      "name": "SP80",
+      "sku": "Robcop",
+      "keyCount": 88,
+      "columns": 18.25,
+      "rows": 6.25,
+      "seatHeightMm": 18.83,
+      "plateTopMm": null,
+      "rimTopMm": 20.81,
+      "caseOffsetXMm": 1.39,
+      "caseOffsetZMm": 2.58,
+      "tiltDeg": 8,
+      "models": [
+        {
+          "checksum": "dd6678eff0a531fdb8a85f833471fb981c4b9007e031b6c68e67358af73d6655",
+          "sizeMb": 1.45,
+          "file": "model/dd6678eff0a531fdb8a85f833471fb981c4b9007e031b6c68e67358af73d6655.mtl3d",
+          "parts": [
+            {
+              "id": "robcop/colorway-case",
+              "nodes": [
+                "space80-upper",
+                "space80-bottom"
+              ],
+              "materials": [
+                "space80-case",
+                "space80-badge"
+              ]
+            },
+            {
+              "id": "robcop/colorway-weight",
+              "nodes": [
+                "space80-weight"
+              ],
+              "materials": [
+                "space80-weight"
+              ]
+            }
+          ],
+          "calibration": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale_mm": 1000
+          }
+        }
+      ],
+      "rollDeg": 0,
+      "seatTweakMm": 1
     }
   ]
 }
