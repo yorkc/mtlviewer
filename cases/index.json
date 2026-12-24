@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:05:34.508Z",
+  "generatedAt": "2026-12-23T04:55:33.960Z",
   "source": "keycraft.art 公开组合目录（/api/combinations/catalog）",
   "mmPerU": 19.05,
   "packs": [
@@ -45,7 +45,8 @@
             "scale_mm": 100
           }
         }
-      ]
+      ],
+      "innerMaskSinkMm": 6
     },
     {
       "id": "n70",
@@ -95,7 +96,8 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 2
+      "seatTweakMm": 2,
+      "innerMaskSinkMm": 6
     },
     {
       "id": "t600",
@@ -140,7 +142,58 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 3
+      "seatTweakMm": 3,
+      "innerMaskSinkMm": 6
+    },
+    {
+      "id": "custom-459f2b489d46",
+      "name": "tiga",
+      "sku": "tiga · 67 键",
+      "keyCount": 67,
+      "columns": 16,
+      "rows": 5,
+      "seatHeightMm": 1.52,
+      "plateTopMm": -0.47,
+      "rimTopMm": 17.2,
+      "caseOffsetXMm": -0.19,
+      "caseOffsetZMm": 8.1,
+      "tiltDeg": 7,
+      "rollDeg": 0,
+      "seatTweakMm": 7,
+      "innerMaskSinkMm": 6,
+      "models": [
+        {
+          "checksum": "459f2b489d460a21b295a5bbccd3886196c309da56531a2bc115baa6c9d8e52c",
+          "sizeMb": 4,
+          "file": "model/459f2b489d460a21b295a5bbccd3886196c309da56531a2bc115baa6c9d8e52c.mtl3d",
+          "parts": [
+            {
+              "id": "custom/case",
+              "nodes": [
+                "底壳-光泽1",
+                "底壳-光泽1_1",
+                "底壳-光泽1_2",
+                "翻毛皮",
+                "脚贴",
+                "指示灯",
+                "外壳",
+                "新饰条20261012-pvd",
+                "新饰条20261012-阳极",
+                "螺丝_1",
+                "螺丝-螺丝",
+                "螺丝-镭雕",
+                "螺丝-螺丝_1",
+                "螺丝-镭雕_1",
+                "logo"
+              ],
+              "materials": []
+            }
+          ],
+          "calibration": {
+            "scale_mm": 100
+          }
+        }
+      ]
     },
     {
       "id": "product_f8c9a3a00e01",
@@ -188,7 +241,8 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 0
+      "seatTweakMm": 0,
+      "innerMaskSinkMm": 6
     },
     {
       "id": "product_ac1da19729eb",
@@ -245,7 +299,8 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 6
+      "seatTweakMm": 6,
+      "innerMaskSinkMm": 6
     },
     {
       "id": "product_6f69682a10b3",
@@ -319,7 +374,8 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 6
+      "seatTweakMm": 6,
+      "innerMaskSinkMm": 6
     },
     {
       "id": "product_4811a4c95b6d",
