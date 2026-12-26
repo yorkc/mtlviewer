@@ -46,7 +46,13 @@
           }
         }
       ],
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.42,
+        "zInsetMm": 0,
+        "source": "fallback"
+      }
     },
     {
       "id": "n70",
@@ -97,7 +103,14 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 2,
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.9041,
+        "yRatio": 0.3218,
+        "zInsetMm": 0,
+        "source": "mesh",
+        "nodeName": "usb口(外圈金属，线芯金属，主体塑料白色固定材质)"
+      }
     },
     {
       "id": "t600",
@@ -143,7 +156,14 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 3,
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.1659,
+        "zInsetMm": 0,
+        "source": "mesh",
+        "nodeName": "usb(外圈金属，线芯金属，主体塑料黑色固定材质)"
+      }
     },
     {
       "id": "custom-459f2b489d46",
@@ -193,7 +213,13 @@
             "scale_mm": 100
           }
         }
-      ]
+      ],
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.42,
+        "zInsetMm": 0,
+        "source": "fallback"
+      }
     },
     {
       "id": "product_f8c9a3a00e01",
@@ -242,7 +268,14 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 0,
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.4468,
+        "zInsetMm": 6,
+        "source": "mesh",
+        "nodeName": "USBC_Connx"
+      }
     },
     {
       "id": "product_ac1da19729eb",
@@ -300,7 +333,13 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 6,
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.42,
+        "zInsetMm": 0,
+        "source": "fallback"
+      }
     },
     {
       "id": "product_6f69682a10b3",
@@ -375,7 +414,14 @@
       ],
       "rollDeg": 0,
       "seatTweakMm": 6,
-      "innerMaskSinkMm": 6
+      "innerMaskSinkMm": 6,
+      "usbAnchor": {
+        "xRatio": 0.5,
+        "yRatio": 0.35,
+        "zInsetMm": 2.5,
+        "source": "mesh",
+        "nodeName": "piggy__USBCConnx.008"
+      }
     },
     {
       "id": "product_4811a4c95b6d",
@@ -433,7 +479,13 @@
         }
       ],
       "rollDeg": 0,
-      "seatTweakMm": 1
+      "seatTweakMm": 1,
+      "usbAnchor": {
+        "xRatio": 0.7928,
+        "yRatio": 0.7324,
+        "zInsetMm": 10,
+        "source": "cutout"
+      }
     }
   ]
 }
